@@ -27,6 +27,9 @@
 
  `create mode 100644 sp/game/mod_hl2/voice_ban.dt`
 
+ `create mode 100644 sp/game/mod_hl2/modelsounds.cache`
+
+
 
 `// create mode 100755 sp/game/mod_hl2/bin/client_srv.so`
 `// create mode 100755 sp/game/mod_hl2/bin/client_srv.so.dbg`
@@ -50,8 +53,6 @@
 
  `create mode 100755 sp/game/mod_hl2/maps/test_hardware.bsp`
 
-
- `create mode 100644 sp/game/mod_hl2/modelsounds.cache`
 
 
  `create mode 100755 sp/game/mod_hl2/resource/sourcetest.ttf`
