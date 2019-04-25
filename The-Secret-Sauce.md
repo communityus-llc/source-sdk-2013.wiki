@@ -1,3 +1,7 @@
+Too Big A Secret! (over 150 MB)
+sp/game/mod_hl2/sourcetest_pak_000.vpk
+sp/game/mod_hl2/bin/client_srv.so.dbg
+
 29 files changed, 1172 insertions(+), 3 deletions(-)
  create mode 100644 sp/game/mod_hl2/GameState.txt
  create mode 100755 sp/game/mod_hl2/bin/client_srv.so
