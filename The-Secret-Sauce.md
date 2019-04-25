@@ -4,6 +4,9 @@
 
 `sp/game/mod_hl2/bin/client_srv.so.dbg`
 
+Untracked files:
+	../game/mod_hl2/save/
+
 
 `29 files changed, 1172 insertions(+), 3 deletions(-)`
 
